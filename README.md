@@ -14,6 +14,11 @@ This repository contains multiple Power BI projects designed to showcase skills 
 
 ---
 
+## Decisions
+-Data Driven Decisions have been added in all Power BI projects at the end tab of the powerbi file
+
+---
+
 ## 🎓 Batch Performance Dashboard
 
 ## 📌 Project Overview
