@@ -122,6 +122,6 @@ A dedicated Data-Driven Decisions tab is included at the end of the Power BI rep
 
 **Muhammad Maaz Anwer**
 
-[Connect on LinkedIn](https://www.linkedin.com/in/muhammad-maaz-anwer-63105523a/)
+[Connect on LinkedIn](https://www.linkedin.com/in/maaz-anwer-63105523a/)
 
 [Back to Power BI Portfolio](../README.md)
