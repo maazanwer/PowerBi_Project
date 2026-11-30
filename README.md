@@ -1,199 +1,68 @@
 # Power BI Dashboard Portfolio
 
-This repository contains multiple Power BI projects designed to showcase skills in data analysis, DAX, data modeling, and professional dashboard design. Each project focuses on a specific domain and demonstrates end-to-end report building.
+This repository contains a collection of interactive Power BI dashboards developed to demonstrate practical skills in data analysis, business intelligence, DAX, data modelling, and dashboard design.
 
----
+Each project focuses on a different business domain and demonstrates how data can be transformed into meaningful visual insights to support analysis and decision-making.
 
-## 📌 Table of Contents
-- [Project 4: Batch Performance Analytics – Power BI Dashboard](#Batch-Performance-Dashboard)
-- [Project 1: Sales Analytics Dashboard](#project-1-sales-analytics-dashboard)
-- [Project 2: Insurance Analytics Dashboard](#project-2-insurance-analytics-dashboard)
-- [Project 3: UPI Transaction Analytics Dashboard](#project-3-upi-transaction-analytics-dashboard)
-- [Notes](#notes)
-- [Connect with Me](#connect-with-me)
+## Projects
 
----
+| Project | Description | Key Technologies |
+|---|---|---|
+| [Project 1: Sales Analytics](./01-Sales-Analytics/README.md) | Interactive analysis of sales, profitability, products, and regional performance. | Power BI, DAX, Data Modelling |
+| [Project 2: Insurance Analytics](./02-Insurance-Analytics/README.md) | Analysis of insurance claims, premiums, customer risk, and policy expiry. | Power BI, DAX, MSSQL |
+| [Project 3: UPI Transaction Analytics](./03-UPI-Transaction-Analytics/README.md) | Analysis of digital payment behaviour, transaction trends, and customer patterns. | Power BI, DAX, Bookmarks, Tooltips |
 
-## Decisions
--Data Driven Decisions have been added in all Power BI projects at the end tab of the powerbi file
+## What This Portfolio Demonstrates
 
----
+The projects collectively demonstrate practical experience in:
 
-## 🎓 Batch Performance Dashboard
+- **Data Analysis:** Exploring business datasets to identify trends, patterns, and meaningful relationships.
+- **DAX:** Developing measures and calculations to support interactive analysis.
+- **Data Modelling:** Organising data and relationships to support reliable reporting.
+- **Interactive Dashboards:** Building reports with dynamic filtering, drill-through functionality, bookmarks, and custom tooltips.
+- **Data Visualisation:** Presenting information through KPIs, charts, heatmaps, maps, and comparative visuals.
+- **Decision Support:** Translating analytical findings into useful information for business decisions.
 
-## 📌 Project Overview
-This project analyzes the academic performance of an entire university batch using **Power BI**.  
-It is based on **real-world data** (4,000+ rows, 6–7 columns), which I personally collected, cleaned, and transformed from raw numeric sheets.  
+## Data-Driven Decisions
 
-The dashboard is designed to:
-- Track individual student performance across 8 semesters and 20+ subjects
-- Compare students against class averages, rankings, and percentiles
-- Highlight anomalies, failures, and consistency patterns
-- Reveal grading trends and subject difficulty across instructors
-- Provide interactive exploration where each visual filters others logically
+Each Power BI project includes a dedicated Data-Driven Decisions section in the final report tab. This section connects the dashboard analysis with practical considerations and potential actions based on the findings.
 
----
+## Repository Structure
 
-## 🛠️ Features & Pages
+```text
+PowerBI-Portfolio/
+│
+├── README.md
+│
+├── 01-Sales-Analytics/
+│   ├── README.md
+│   └── Project 1 Sales Data.pbix
+│
+├── 02-Insurance-Analytics/
+│   ├── README.md
+│   └── Project 2 Insurance Data.pbix
+│
+└── 03-UPI-Transaction-Analytics/
+    ├── README.md
+    └── Project 3 UPI Data.pbix
+```
 
-### ✅ **1. Personal & Subject Overview**
-- Displays an individual student's strongest and weakest subjects  
-- Shows semester-wise performance trend  
-- KPIs: Average Score, Best/Weakest Subject
+Each project folder contains its own README with a detailed explanation of the project, its features, tools, and analytical approach.
 
-### ✅ **2. Peer Comparison**
-- Ranks all students (1–82) and calculates percentiles dynamically  
-- Score distribution histogram with highlighted individual performance  
-- Comparison bar chart by IDs
+## How to Explore the Projects
 
-### ✅ **3. Consistency & Anomaly Analysis**
-- Scatter plot: **Average Score vs Consistency vs Rank** (bubble size scaled by inverted rank)  
-- Heatmap showing pass/fail trends per student and subject  
-- Insights into students with irregular performance patterns
+1. Open the project folder you are interested in.
+2. Read its individual README to understand the dashboard and its functionality.
+3. Download the `.pbix` file.
+4. Open it using Microsoft Power BI Desktop to explore the interactive report.
 
-### ✅ **4. Instructor Insights**
-- Average scores grouped by instructor  
-- Breakdown of subject performance by instructor  
-- Identifies toughest and easiest graders
+## About This Portfolio
 
-### ✅ **5. Individual vs Class Battle**
-- Side-by-side comparison of **individual average vs class average** (subject-wise and semester-wise)  
-- Dynamic filtering for subject, semester, and instructor
+This repository reflects my interest in using data analysis and business intelligence to understand business problems, identify patterns, and communicate findings through interactive dashboards.
 
-### ✅ **6. Top 10 Performance Battle**
-- Semester-wise line chart of the top 10 performers  
-- Shows ranking shifts across semesters (who rose, who fell)
-
----
-
-## 🧹 Data Preparation
-- **Source:** Raw numeric grade sheets (manually compiled)  
-- **Rows:** 4,000+  
-- **Columns:** 6–7 (Student ID, Subject, Instructor, Semester, Exam Type, Score, etc.)  
-- Cleaned, standardized, and transformed using Power Query and manual checks.
-
----
-
-## 🧠 Techniques & Skills Demonstrated
-- **Power BI Development**
-  - DAX measures (Ranking, Percentile, Consistency, Inverted Rank Bubble Sizes)
-  - Dynamic cross-filtering and drill-downs
-  - Heatmap and custom scatter plot sizing logic
-- **Data Cleaning**
-  - Manual inspection and correction of 4,000+ raw rows
-  - Handling missing/erroneous data
-- **Data Storytelling**
-  - Visualization flow designed to answer "why" questions
-  - Logical narrative from personal performance → class patterns → instructor influence
-
----
-
-## 🎨 Design & Theme
-- **Dark Theme** with **Gold Accents** for clear readability and a professional aesthetic  
-- Interactive elements configured for logical exploration
-
----
-
-## 🚀 Key Insights
-- Some subjects had extremely high failure rates compared to others  
-- Certain instructors consistently graded lower/harder than peers  
-- Top performers maintained high consistency, while low performers showed irregular patterns  
-- The dashboard provides **evidence-backed insights** into grading fairness, student trends, and anomalies
-
----
-
-## 📂 Files Included
-- `Batch_Performance.pbix` – Power BI report file  
-- `Dataset.xlsx` – Cleaned dataset (if shareable)  
-- `README.md` – Project documentation (this file)  
-
----
-
-## 📈 Future Enhancements
-- Add **predictive analytics** (GPA forecast) using Python
-- Integrate with **Plotly/Dash** for interactive web deployment
-- Expand visuals with **advanced Power BI bookmarks** and **storytelling animations**
-
----
-
-## 🏆 Why This Project?
-This dashboard not only analyzes data but also **tells a story** of performance, struggle, and growth.  
-It is my **flagship project** to demonstrate:
-- **Technical Power BI expertise**
-- **Analytical thinking**
-- **Real-world data handling**
-- **Strong data storytelling skills**
-
----
-
-## Project 1: Sales Analytics Dashboard
-
-A dynamic and interactive sales dashboard built using fictional sales data.
-
-### Key Features
-- KPI Cards for Total Sales, Profit, Orders, and Units Sold  
-- Year-over-Year Growth Tracking  
-- Daily and Monthly Sales Trends  
-- Top & Bottom 5 Products  
-- Calendar Heatmap (Week × Month)  
-- Dynamic, Context-Aware Filtering  
-- Map-based Regional Sales Performance  
-
-### Tools Used
-- Power BI Desktop  
-- DAX  
-- Data Modeling
-
----
-
-## Project 2: Insurance Analytics Dashboard
-
-An insurance dashboard focused on claim trends, risk profiling, and premium analysis.
-
-### Key Features
-- High-Risk Customer Identification using Risk Ratio  
-- Claims-to-Premium Ratio Analysis  
-- 30/60/90-Day Policy Expiry Tracker  
-- Age Group & Policy Type Claim Distribution  
-- Gender-based Premium Contributions  
-- Claim Explorer with Drill-through Functionality  
-- KPI Cards for Settled Claims, Pending Claims, and Premiums  
-
-### Tools Used
-- Power BI Desktop  
-- DAX  
-- Relationship Modeling  
-- Conditional Formatting & Custom Filtering Logic  
-- MSSQL
-
----
-
-## Project 3: UPI Transaction Analytics Dashboard
-
-An analytical dashboard visualizing UPI transaction behavior, with an emphasis on interactivity and user-centric insights.
-
-### Key Features
-- Monthly Transaction Trend (Line & Bar toggle using Bookmarks)  
-- Matrix visual for city-wise monthly breakdown of Amounts & Remaining Balances  
-- Time vs Purpose Heatmap to analyze customer behavior patterns  
-- Bubble chart showing transaction device types across Age Groups  
-- Smart Tooltips with on-hover insights including:
-  - Merchant-specific metrics  
-  - Purpose distributions  
-  - Failed transaction tracking  
-- Dynamic filtering for Payment Method, City, Purpose, Bank Name, and more  
-
-### Tools Used
-- Power BI Desktop  
-- DAX  
-- Tooltip Pages & Bookmark Navigation  
-- UX-focused Visual Layout  
-- Data Modeling
-
-
-
----
+I aim to build analytical solutions that go beyond presenting numbers by making the underlying information easier to understand and use in decision-making.
 
 ## Connect with Me
 
-Feel free to connect on [LinkedIn](https://www.linkedin.com/in/muhammad-maaz-anwer-63105523a/) or reach out if you're interested in collaboration, feedback, or just to talk data.
+**LinkedIn:** [Muhammad Maaz Anwer](https://www.linkedin.com/in/muhammad-maaz-anwer-63105523a/)
+
