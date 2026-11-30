@@ -64,5 +64,5 @@ I aim to build analytical solutions that go beyond presenting numbers by making 
 
 ## Connect with Me
 
-**LinkedIn:** [Muhammad Maaz Anwer](https://www.linkedin.com/in/muhammad-maaz-anwer-63105523a/)
+**LinkedIn:** [Muhammad Maaz Anwer](https://www.linkedin.com/in/maaz-anwer-63105523a/)
 
